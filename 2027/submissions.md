@@ -7,8 +7,6 @@ title: "ProbNum 2027 &ndash; Submissions"
 
 <!-- The [OpenReview site](https://openreview.net/group?id=ProbNum/2026/Conference) is now live for submissions with a deadline of 26th March 2026 (anywhere on Earth). Please carefully read the submission instructions below before submitting. -->
 
-<!-- If you would like to review for ProbNum 2027, please fill in the [reviewer self-nomination form](https://docs.google.com/forms/d/e/1FAIpQLSdMBkGISvwb1tpTjHsYScsFGeDLwkjQRjugopxicghmoUMqbA/viewform?usp=publish-editor). -->
-
 <!-- --- -->
 
 ## Call for Papers
@@ -18,16 +16,18 @@ Subject areas are **methods, theory and applications** of probabilistic numerics
 The authors of accepted papers will present talks and/or posters at ProbNum 2027. 
 <!-- Details are as follows. -->
 
+If you would like to review for ProbNum 2027, please fill in the [reviewer self-nomination form](https://forms.gle/eWg7nD2vj1u7kkpYA).
 
-<!-- ---
+---
 ### Key Dates
 
-The current schedule, subject to revision, for submission and the review process is as follows. All deadlines are anywhere on Earth.
+The current schedule, subject to revision, for submission and the review process is as follows. All deadlines are anywhere on Earth. There will be no extensions to the submission deadline.
 
-- **Submission Deadline:** 5th March 2026 — **Extended to 26th March**
-- **Reviews Released:** 16th April 2026
+- **Submission Deadline:** 18th March 2027
+- **Reviews Released:** 16th April 2027
 - **Responses Due:** 23th April 2026
-- **Decisions:** 14th May 2026 -->
+- **Discussion Period:** 23th to 30th April 2027
+- **Decisions:** 14th May 2027
 
 ---
 ### Subject Areas

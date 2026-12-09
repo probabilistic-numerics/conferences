@@ -13,7 +13,13 @@ ProbNum 2027 welcomes researchers and practitioners interested in methods, theor
 --- 
 #### Venue and Dates
 
-ProbNum 2027 will be held at Lund University in autumn 2027.
+ProbNum 2027 will be held at Lund University in September 2027.
+
+- **Submission Deadline:** 18th March 2027
+- **Reviews Released:** 16th April 2027
+- **Responses Due:** 23th April 2026
+- **Discussion Period:** 23th to 30th April 2027
+- **Decisions:** 14th May 2027
 
 --- 
 
