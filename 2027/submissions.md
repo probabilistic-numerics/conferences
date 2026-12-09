@@ -11,7 +11,7 @@ title: "ProbNum 2027 &ndash; Submissions"
 
 ## Call for Papers
 
-ProbNum 2027 will have a dedicated volume in the [Proceedings of Machine Learning Research (PMLR)](https://proceedings.mlr.press), where accepted papers will be published. A submission should be up to **8 pages (or shorter)** using dedicated style files (appendix excluded). The submission deadline is scheduled for the **spring 2027**.
+ProbNum 2027 will have a dedicated volume in the [Proceedings of Machine Learning Research (PMLR)](https://proceedings.mlr.press), where accepted papers will be published. A submission should be up to **8 pages (or shorter)** using dedicated style files (appendix excluded). The submission deadline is scheduled for the **18th March 2027**.
 Subject areas are **methods, theory and applications** of probabilistic numerics. 
 The authors of accepted papers will present talks and/or posters at ProbNum 2027. 
 <!-- Details are as follows. -->
