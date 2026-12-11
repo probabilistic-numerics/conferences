@@ -40,7 +40,11 @@
 
     <body>
 
-        {% include header-image.html %}
+        <div class="container-fluid header">
+            <div class="row">
+            <img class="headerImage" src="{{ page.header_image }}" alt="ProbNum header" style="width: 100%; height: auto;">
+            </div><!-- /.row -->    
+        </div><!-- /.container -->
 
         <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
             <div class="container">

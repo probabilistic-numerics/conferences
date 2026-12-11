@@ -3,19 +3,10 @@
     top: 0;
 }
 
-/* Header image above the navbar: same look as on the main conferences page
-   (keep in sync with the styles in _layouts/home.html). */
-
-/* space between the header image and the navbar; div.header rather than
-   .header because the footer reuses the .header class */
-div.header {
-    margin-bottom: 1.5rem;
-}
-
-/* keep the logo a sensible size on wide screens */
-.header .headerImage {
-    max-width: 600px;
-    margin: 0 auto;
+.headerImage { 
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
 }
 
 .navbar {
