@@ -1,6 +1,6 @@
 ---
 title: "ProbNum 2027 &ndash; Submissions"
-# header_image: LUT.jpg
+header_image: ../pn-logo-dark-txtbelow.svg
 ---
 
 <!-- ## **Submissions Live!** -->
