@@ -1,16 +1,25 @@
-.header {
-    width: 100%;
-    top: 0;
-}
-
-.headerImage { 
-    width: 100%;
-    padding-left: 0;
-    padding-right: 0;
-}
-
 .navbar {
     background-color: #28A8A8;
+}
+
+/* space between the header image and the navbar */
+.header {
+    margin-bottom: 1.5rem;
+}
+
+/* keep the logo a sensible size on wide screens */
+.header .headerImage {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* keep anchored headings clear of the sticky navbar */
+main h2, main h3, main h4, main h5 {
+    scroll-margin-top: 5rem;
+}
+
+main h5 {
+    margin-top: 1.25rem;
 }
 
 /* Each schedule row is one .entry block with a hanging indent: the time is an
