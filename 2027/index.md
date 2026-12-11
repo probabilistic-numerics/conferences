@@ -1,6 +1,7 @@
 ---
 title: "ProbNum 2027"
-#  header_image: LUT.jpg
+header_image: pn-logo-dark-txtbelow.svg
+description: "ProbNum is the international conference series on Probabilistic Numerics, methods for statistically solving numerical problems and probabilistically quantifying the numerical errors as computational uncertainties."
 ---
 ## **ProbNum 2027: The 3rd International Conference on Probabilistic Numerics**
 ### September 2027 in Lund, Sweden
